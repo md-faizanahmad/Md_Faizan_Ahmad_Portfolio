@@ -27,7 +27,7 @@ export default function DevToolKitAbout() {
           <div className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-blue-300/20 blur-3xl dark:bg-blue-500/10" />
           <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-blue-200/30 blur-3xl dark:bg-blue-500/10" />
 
-          {/* Top-left Logo */}
+          {/* Logo */}
           <div className="absolute -left-4 top-0 z-20 sm:left-8 sm:top-8 lg:left-0 lg:top-2">
             <div className="flex h-14 w-45 items-center justify-center p-2 dark:bg-black">
               <Image
@@ -47,7 +47,7 @@ export default function DevToolKitAbout() {
             <div className="relative order-1 flex min-h-[220px] items-center justify-center sm:min-h-[300px] lg:order-2 lg:min-h-[380px]">
               <Image
                 src={DevToolKitBlogHero}
-                alt="DevToolKit developer utilities preview"
+                alt="DevToolKit application preview"
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="h-auto max-h-[420px] w-full object-contain"
@@ -66,6 +66,11 @@ export default function DevToolKitAbout() {
 
               <p className="mt-3 text-lg text-gray-600 dark:text-gray-400">
                 {projectMeta.tagline}
+              </p>
+
+              <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-medium text-blue-700 dark:border-blue-900 dark:bg-blue-950/40 dark:text-blue-300">
+                <span className="h-2 w-2 rounded-full bg-green-500" />
+                {projectMeta.status}
               </p>
             </header>
           </div>
@@ -139,7 +144,7 @@ export default function DevToolKitAbout() {
           </div>
         </section>
 
-        {/* Platforms */}
+        {/* Platform Availability */}
         <section className="py-10">
           <div className="flex items-center gap-3">
             <platforms.icon size={22} className="text-blue-600" />
@@ -210,6 +215,35 @@ export default function DevToolKitAbout() {
           <p className="mt-3 max-w-3xl text-sm leading-7 text-gray-600 dark:text-gray-400">
             {closing.description}
           </p>
+        </section>
+
+        {/* Project Links */}
+        <section className="border-t border-gray-200 py-10 dark:border-gray-800">
+          <h2 className="text-xl font-bold">Explore DevToolKit</h2>
+
+          <p className="mt-3 max-w-3xl text-sm leading-7 text-gray-600 dark:text-gray-400">
+            Explore the live application or browse the source code on GitHub.
+          </p>
+
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a
+              href={projectMeta.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-700"
+            >
+              Live Application
+            </a>
+
+            <a
+              href={projectMeta.codeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-lg border border-gray-300 px-5 py-2.5 text-sm font-semibold transition hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-900"
+            >
+              GitHub Repository
+            </a>
+          </div>
         </section>
 
         {/* Footer */}

@@ -119,13 +119,13 @@ export const projectSections = {
         icon: Monitor,
         title: "Web Application · Live",
         description:
-          "Currently deployed and accessible through the web. Use developer utilities directly from your browser.",
+          "Currently deployed on Vercel and accessible through the web. Use developer utilities directly from your browser.",
       },
       {
         icon: Chrome,
         title: "Chrome Extension · Coming Soon",
         description:
-          "The Chrome extension version has been developed and is planned for Chrome Web Store publication in the coming months.",
+          "The Chrome extension version has been developed using Chrome Extension API and Manifest V3. Chrome Web Store publication is planned for the coming months.",
       },
     ],
   },
