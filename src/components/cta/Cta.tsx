@@ -7,7 +7,7 @@ import { useRef } from "react";
 import projects from "@/public/project.json";
 
 const CTA = () => {
-  const ctaRef = useRef(null);
+  const ctaRef = useRef<HTMLElement>(null);
 
   const { scrollYProgress } = useScroll({
     target: ctaRef,
@@ -17,54 +17,57 @@ const CTA = () => {
   const opacity = useTransform(scrollYProgress, [0, 0.5], [0, 1]);
   const scale = useTransform(scrollYProgress, [0, 0.5], [0.98, 1]);
 
-  const projectImages = projects.map((item) => item.image);
+  // Filter out empty or invalid image paths
+  const projectImages = projects
+    .map((item) => item.image)
+    .filter(
+      (image): image is string =>
+        typeof image === "string" && image.trim().length > 0,
+    );
 
   return (
     <section
       ref={ctaRef}
-      className="relative overflow-hidden py-20 px-4 sm:px-6 lg:px-8 bg-[color:var(--background)] text-[color:var(--foreground)]"
+      className="relative overflow-hidden bg-[color:var(--background)] px-4 py-20 text-[color:var(--foreground)] sm:px-6 lg:px-8"
     >
       {/* Background Carousel */}
-      <div className="absolute inset-0 z-25 overflow-hidden opacity-15">
-        <motion.div
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{
-            duration: 40,
-            repeat: Infinity,
-            ease: "linear",
-          }}
-          className="flex w-max gap-6"
-        >
-          {[...projectImages, ...projectImages].map((image, index) => (
-            <div
-              key={index}
-              className="relative h-[320px] w-[520px] shrink-0 rounded-2xl bg-black/20 p-2"
-            >
-              <Image
-                src={image}
-                alt="Project Preview"
-                fill
-                unoptimized
-                className="object-contain rounded-2xl p-3"
-                loading="eager"
-              />
-            </div>
-          ))}
-        </motion.div>
-      </div>
+      {projectImages.length > 0 && (
+        <div className="absolute inset-0 z-25 overflow-hidden opacity-15">
+          <motion.div
+            animate={{ x: ["0%", "-50%"] }}
+            transition={{
+              duration: 40,
+              repeat: Infinity,
+              ease: "linear",
+            }}
+            className="flex w-max gap-6"
+          >
+            {[...projectImages, ...projectImages].map((image, index) => (
+              <div
+                key={`${image}-${index}`}
+                className="relative h-[320px] w-[520px] shrink-0 rounded-2xl bg-black/20 p-2"
+              >
+                <Image
+                  src={image}
+                  alt="Project Preview"
+                  fill
+                  unoptimized
+                  className="rounded-2xl object-contain p-3"
+                  loading="eager"
+                />
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      )}
 
       {/* Overlay */}
-      {/* <div className="absolute inset-0 z-10 bg-[color:var(--background)]/82 backdrop-blur-sm" /> */}
       <div
         className="
-    absolute inset-0 z-10 backdrop-blur-sm
-
-    /* LIGHT MODE */
-    bg-white/80
-
-    /* DARK MODE */
-    dark:bg-black/60
-  "
+          absolute inset-0 z-10 backdrop-blur-sm
+          bg-white/80
+          dark:bg-black/60
+        "
       />
 
       {/* Content */}
@@ -86,15 +89,13 @@ const CTA = () => {
           <Link
             href="mailto:md.faizan.ahmad.web@gmail.com"
             className="
-        inline-block rounded-full px-8 py-3 font-semibold 
-        transition-all duration-300 shadow-sm
-
-        /* LIGHT MODE */
-        bg-black text-white hover:bg-white hover:text-black border border-black
-
-        /* DARK MODE */
-        dark:bg-white dark:text-black dark:hover:bg-black dark:hover:text-white dark:border-white
-      "
+              inline-block rounded-full border border-black
+              bg-black px-8 py-3 font-semibold text-white
+              shadow-sm transition-all duration-300
+              hover:bg-white hover:text-black
+              dark:border-white dark:bg-white dark:text-black
+              dark:hover:bg-black dark:hover:text-white
+            "
           >
             Contact Me
           </Link>

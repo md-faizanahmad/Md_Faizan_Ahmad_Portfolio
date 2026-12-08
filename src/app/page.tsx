@@ -179,7 +179,6 @@ export default function Home() {
               </Link>
             </div>
           </section>
-
           <CTA />
         </div>
       </main>
