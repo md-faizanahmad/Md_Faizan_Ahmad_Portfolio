@@ -1,10 +1,5 @@
 import Image from "next/image";
-import {
-  DevToolKit,
-  DevToolKitBlogHero,
-  projectMeta,
-  projectSections,
-} from "./devtool-kit.config";
+import { projectMeta, projectSections } from "./devtool-kit.config";
 
 export default function DevToolKitAbout() {
   const {
@@ -28,10 +23,10 @@ export default function DevToolKitAbout() {
           <div className="pointer-events-none absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-blue-200/30 blur-3xl dark:bg-blue-500/10" />
 
           {/* Logo */}
-          <div className="absolute -left-4 top-0 z-20 sm:left-8 sm:top-8 lg:left-0 lg:top-2">
-            <div className="flex h-14 w-45 items-center justify-center p-2 dark:bg-black">
+          <div className="absolute left-4 top-4 z-20 sm:left-6 sm:top-6 lg:left-8 lg:top-2">
+            <div className="flex h-14 w-14 items-center justify-center">
               <Image
-                src={DevToolKit}
+                src="https://res.cloudinary.com/dyefyrszz/image/upload/v1796744236/logo_pynoan.png"
                 alt="DevToolKit logo"
                 width={56}
                 height={56}
@@ -46,8 +41,10 @@ export default function DevToolKitAbout() {
             {/* Application Preview */}
             <div className="relative order-1 flex min-h-[220px] items-center justify-center sm:min-h-[300px] lg:order-2 lg:min-h-[380px]">
               <Image
-                src={DevToolKitBlogHero}
-                alt="DevToolKit application preview"
+                src="https://res.cloudinary.com/dyefyrszz/image/upload/v1796744142/extension_zghogq.png"
+                alt="DevToolKit Chrome extension preview"
+                width={1200}
+                height={800}
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="h-auto max-h-[420px] w-full object-contain"
