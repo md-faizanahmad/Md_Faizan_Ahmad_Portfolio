@@ -16,10 +16,10 @@ import {
   Workflow,
 } from "lucide-react";
 
-import DevToolKit from "@/devtool-kit/images/devtoolkit.png";
-import DevToolKitBlogHero from "@/devtool-kit/images/DevToolKit-Blog-Hero.png";
+// import DevToolKit from "@/devtool-kit/images/devtoolkit.png";
+// import DevToolKitBlogHero from "@/devtool-kit/images/DevToolKit-Blog-Hero.png";
 
-export { DevToolKit, DevToolKitBlogHero };
+// export { DevToolKit, DevToolKitBlogHero };
 
 export const projectMeta = {
   category: "Featured Project · Developer Productivity Toolkit",
