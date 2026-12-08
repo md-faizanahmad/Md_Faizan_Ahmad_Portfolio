@@ -22,11 +22,14 @@ import DevToolKitBlogHero from "@/devtool-kit/images/DevToolKit-Blog-Hero.png";
 export { DevToolKit, DevToolKitBlogHero };
 
 export const projectMeta = {
-  category: "Featured Project · Developer Productivity Tool",
+  category: "Featured Project · Developer Productivity Toolkit",
   title: "DevToolKit",
-  tagline: "Simplify. Develop. Build Faster.",
+  tagline: "Essential Developer Tools. All in One Place.",
   technologies: ["React", "TypeScript", "Vite"],
   author: "Md Faizan Ahmad",
+  status: "Web App Live · Chrome Extension Coming Soon",
+  liveUrl: "https://devtool-kit-plum.vercel.app/",
+  codeUrl: "https://github.com/md-faizanahmad/dev-tool-kit",
 };
 
 export const projectSections = {
@@ -34,7 +37,7 @@ export const projectSections = {
     title: "About the Project",
     paragraphs: [
       "DevToolKit is a developer productivity toolkit featuring 25+ essential utilities designed to simplify everyday development tasks. It brings commonly used tools for formatting code, working with data, testing patterns, building API requests and handling other development operations into one organized platform.",
-      "Instead of switching between multiple websites for individual utilities, developers can access useful tools from a single interface. DevToolKit is designed to be available as both a web application and a Chrome extension.",
+      "Instead of switching between multiple websites for individual utilities, developers can access useful tools from a single interface. The web application is currently live, with a Chrome extension version developed and planned for future publication on the Chrome Web Store.",
     ],
   },
 
@@ -52,7 +55,7 @@ export const projectSections = {
     title: "The Idea Behind the Project",
     paragraphs: [
       "The main idea was to build more than a collection of independent utilities. I wanted to create a unified developer experience where useful tools are organized, accessible and easy to use.",
-      "Making the toolkit available through both a web application and a Chrome extension provides developers with different ways to access these utilities depending on their workflow.",
+      "The project is designed to support both web and browser-based workflows. The web application provides immediate access to the toolkit, while the Chrome extension brings the same productivity-focused experience closer to the browser.",
     ],
   },
 
@@ -61,7 +64,7 @@ export const projectSections = {
     items: [
       {
         icon: Braces,
-        title: "JSON Formatter",
+        title: "JSON Formatter & Validator",
         description:
           "Format, organize and validate JSON data for improved readability and debugging.",
       },
@@ -110,19 +113,19 @@ export const projectSections = {
 
   platforms: {
     icon: Layers,
-    title: "Available Across Platforms",
+    title: "Platform Availability",
     items: [
       {
         icon: Monitor,
-        title: "Web Application",
+        title: "Web Application · Live",
         description:
-          "Access developer utilities through a responsive web application without installing additional software.",
+          "Currently deployed and accessible through the web. Use developer utilities directly from your browser.",
       },
       {
         icon: Chrome,
-        title: "Chrome Extension",
+        title: "Chrome Extension · Coming Soon",
         description:
-          "Use browser-based access through a Chrome extension developed with Chrome Extension API and Manifest V3.",
+          "The Chrome extension version has been developed and is planned for Chrome Web Store publication in the coming months.",
       },
     ],
   },
@@ -179,16 +182,18 @@ export const projectSections = {
       "Styled the interface using Tailwind CSS.",
       "Implemented application state management with Zustand.",
       "Used React Router for application navigation.",
-      "Designed to support both web application and Chrome extension platforms.",
+      "Developed both web application and Chrome extension versions.",
       "Integrated Chrome Extension API using Manifest V3.",
       "Organized 25+ utilities for everyday developer workflows.",
-      "Built as a frontend-focused application without a custom backend.",
+      "Built without a custom backend or cloud database.",
+      "Deployed the web application using Vercel.",
+      "Maintained source code in a public GitHub repository.",
     ],
   },
 
   closing: {
     title: "Built for Developers",
     description:
-      "DevToolKit represents my approach to solving practical development problems through software. It combines useful utilities, modern frontend technologies and browser integration into one productivity-focused product designed to make everyday development tasks simpler.",
+      "DevToolKit represents my approach to solving practical development problems through software. It combines useful utilities, modern frontend technologies and browser integration into one productivity-focused product. The web application is currently live, with the Chrome extension planned for a future Chrome Web Store release.",
   },
 };
