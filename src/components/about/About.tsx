@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Smartphone } from "lucide-react";
+import { Puzzle, Smartphone } from "lucide-react";
 import { motion } from "framer-motion";
 
 import AboutAnimations from "./AboutAnimations";
@@ -9,7 +9,7 @@ import { aboutConfig } from "./about.config";
 import { useState } from "react";
 
 const About = () => {
-  const { hero, paragraphs, section, appPage } = aboutConfig;
+  const { hero, paragraphs, section, appPage, extensionPage } = aboutConfig;
   const [isExpanded, setIsExpanded] = useState(false);
   return (
     <section
@@ -102,16 +102,35 @@ const About = () => {
             </button>
 
             {/* First App Link */}
+            {/* Explore My Work */}
             <AboutAnimations index={paragraphs.length + 1}>
-              <a
-                href={appPage}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-10 inline-flex items-center gap-2 bg-green-700 px-6 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-green-800 dark:bg-green-600 dark:hover:bg-green-700"
-              >
-                <Smartphone size={17} />
-                Explore My First App
-              </a>
+              <div className="mt-10">
+                <h3 className="mb-4 text-lg font-semibold">Explore My Work</h3>
+
+                <div className="flex flex-wrap gap-3">
+                  {/* First App */}
+                  <a
+                    href={appPage}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-green-700 px-6 py-3 text-sm font-medium text-white transition-colors duration-300 hover:bg-green-800 dark:bg-green-600 dark:hover:bg-green-700"
+                  >
+                    <Smartphone size={17} />
+                    Explore My First App
+                  </a>
+
+                  {/* First Extension */}
+                  <a
+                    href={extensionPage}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 border border-green-700 px-6 py-3 text-sm font-medium text-green-700 transition-colors duration-300 hover:bg-green-700 hover:text-white dark:border-green-500 dark:text-green-400 dark:hover:bg-green-600 dark:hover:text-white"
+                  >
+                    <Puzzle size={17} />
+                    Explore My First Extension
+                  </a>
+                </div>
+              </div>
             </AboutAnimations>
           </div>
 
