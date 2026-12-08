@@ -71,7 +71,7 @@
   {
     "slug": "devtool-kit",
     "title": "DevToolKit",
-    "image": "",
+    "image": "https://res.cloudinary.com/dyefyrszz/image/upload/v1796744142/extension_zghogq.png",
     "description": "A developer productivity toolkit featuring 25+ essential utilities for everyday development tasks, including JSON formatting, JWT decoding, API request building, CSS formatting, regex testing, code conversion, and data generation. Built with React and TypeScript, featuring a responsive interface and designed to be available as both a web application and a Chrome extension.",
     "liveUrl": "https://devtool-kit-plum.vercel.app/",
     "codeUrl": "",
