@@ -22,4 +22,5 @@ export const aboutConfig = {
   },
 
   appPage: "/digital-dost/about",
+  extensionPage: "/devtool-extension",
 };
