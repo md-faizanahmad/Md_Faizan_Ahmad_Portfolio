@@ -74,7 +74,8 @@
     "image": "https://res.cloudinary.com/dyefyrszz/image/upload/v1796744142/extension_zghogq.png",
     "description": "A developer productivity toolkit featuring 25+ essential utilities for everyday development tasks, including JSON formatting, JWT decoding, API request building, CSS formatting, regex testing, code conversion, and data generation. Built with React and TypeScript, featuring a responsive interface and designed to be available as both a web application and a Chrome extension.",
     "liveUrl": "https://devtool-kit-plum.vercel.app/",
-    "codeUrl": "",
+    "codeUrl": "https://github.com/md-faizanahmad/devtool-kit",
+    "category": "Extensions",
     "techStack": [
       "React",
       "TypeScript",
@@ -85,6 +86,25 @@
       "Chrome Extension API",
       "Manifest V3",
       "Lucide React"
+    ],
+    "backend": false
+  },
+  {
+    "slug": "digital-dost",
+    "title": "Digital Dost",
+    "image": "/images/DD-Blog-Hero.png",
+    "description": "A bilingual digital learning mobile application designed to help users develop practical digital skills through step-by-step guides covering social media, AI tools, online safety, and essential digital services. Built with React Native and TypeScript, featuring an intuitive interface, English and Hinglish content, offline access, and locally stored guides for a seamless learning experience without requiring a backend.",
+    "liveUrl": "",
+    "codeUrl": "https://github.com/md-faizanahmad/digital-dost",
+    "category": "App",
+    "techStack": [
+      "React Native",
+      "TypeScript",
+      "JavaScript",
+      "NativeWind",
+      "React Native CLI",
+      "SQLite",
+      "AsyncStorage"
     ],
     "backend": false
   },
