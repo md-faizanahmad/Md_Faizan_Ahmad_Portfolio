@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Github, ExternalLink } from "lucide-react";
+import Title from "../ui/Title";
 
 interface ContributionDay {
   date: string;
@@ -68,12 +69,9 @@ export default function GitHubContributions() {
       {/* Header */}
       <div className="mb-4 flex items-center justify-between">
         <div>
-          <h2 className="text-base font-semibold text-neutral-900 dark:text-neutral-100">
+          <Title as="h2" variant="default" className="text-base font-semibold">
             GitHub Contributions
-          </h2>
-          <p className="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
-            My coding activity
-          </p>
+          </Title>
         </div>
 
         <Link
@@ -88,7 +86,7 @@ export default function GitHubContributions() {
       </div>
 
       {/* Contribution Graph */}
-      <div className="border border-neutral-200 bg-white p-3 dark:border-neutral-800 dark:bg-neutral-950 sm:p-4">
+      <div className="bg-white p-3  dark:bg-neutral-950 sm:p-4">
         {isLoading ? (
           <div className="flex h-24 items-center justify-center text-xs text-neutral-500">
             Loading contributions...
