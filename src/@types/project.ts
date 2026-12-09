@@ -7,6 +7,7 @@ export interface Project {
   techStack: string[];
   description: string;
   backend: boolean;
+  category: string;
 }
 
 export interface ProjectsProps {
