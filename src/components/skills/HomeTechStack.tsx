@@ -1,11 +1,12 @@
 import Link from "next/link";
 import homeTechStack from "@/public/home-tech-stack.json";
+import Title from "../ui/Title";
 
 export default function HomeTechStack() {
   return (
     <section className="mx-auto max-h-screen w-full max-w-6xl px-4">
       <div className="mb-10 flex flex-row items-end justify-between gap-4 sm:mb-14">
-        <h2
+        {/* <h2
           className="
       text-[clamp(3.5rem,9vw,7rem)]
       font-semibold
@@ -15,8 +16,11 @@ export default function HomeTechStack() {
     "
         >
           Tech Stack<span className="text-green-600">.</span>
-        </h2>
+        </h2> */}
 
+        <Title as="h2" variant="section">
+          Tech <span className="text-green-600">Stack.</span>
+        </Title>
         <Link
           href="/about"
           className="
