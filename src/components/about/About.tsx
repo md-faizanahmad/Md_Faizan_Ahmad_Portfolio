@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import AboutAnimations from "./AboutAnimations";
 import { aboutConfig } from "./about.config";
 import { useState } from "react";
+import Title from "../ui/Title";
 
 const About = () => {
   const { hero, paragraphs, section, appPage, extensionPage } = aboutConfig;
@@ -27,7 +28,7 @@ const About = () => {
           }}
           className="mb-12 sm:mb-16"
         >
-          <h1
+          {/* <h1
             className="
             cursor-pointer
     group
@@ -43,7 +44,14 @@ const About = () => {
             </span>
             Me
             <span className="text-green-600">.</span>
-          </h1>
+          </h1> */}
+
+          <Title as="h1" variant="display" className="group cursor-pointer">
+            <span className="transition-colors duration-900 ease-in-out group-hover:text-green-600">
+              About
+            </span>
+            Me<span className="text-green-600">.</span>
+          </Title>
         </motion.div>
 
         {/* Story + Profile Image */}
