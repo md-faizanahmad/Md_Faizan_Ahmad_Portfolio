@@ -19,7 +19,8 @@ const variants = {
 
   default: "text-3xl font-bold tracking-tight sm:text-3xl",
 
-  eyebrow: "mb-2 text-sm font-medium text-[color:var(--muted-foreground)]",
+  eyebrow:
+    "mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-[color:var(--muted-foreground)]",
 };
 
 export default function Title({

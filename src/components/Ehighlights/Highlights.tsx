@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { highlightsConfig } from "./highlights.config";
+import Title from "../ui/Title";
 
 const Highlights = () => {
   const { section, highlights } = highlightsConfig;
@@ -16,16 +17,21 @@ const Highlights = () => {
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.5 }}
         >
-          <p className="mb-2 text-sm font-medium text-[color:var(--muted-foreground)]">
+          {/* <p className="mb-2 text-sm font-medium text-[color:var(--muted-foreground)]">
             {section.eyebrow}
-          </p>
-
-          <h2 className="text-3xl font-bold tracking-tight sm:text-3xl">
+          </p> */}
+          <Title as="h2" variant="medium">
+            WHAT i<span className="text-green-600">DO.</span>
+          </Title>
+          {/* <Title as="h2" variant="default">
             {section.title}
-          </h2>
+          </Title> */}
+          {/* <h2 className="text-3xl font-bold tracking-tight sm:text-3xl">
+            {section.title}
+          </h2> */}
 
-          <p className="mt- text-[color:var(--muted-foreground)]">
-            {section.description}
+          <p className="mt- ms-2 text-[color:var(--muted-foreground)]">
+            {section.title}
           </p>
         </motion.div>
 

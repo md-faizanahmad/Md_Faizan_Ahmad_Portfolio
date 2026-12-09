@@ -11,7 +11,7 @@ import {
 export const highlightsConfig = {
   section: {
     id: "highlights",
-    eyebrow: "What I Work On",
+    eyebrow: "WHAT I DO",
     title: "Building for the web",
     description: "Areas I focus on in web and app development.",
   },
