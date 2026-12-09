@@ -39,10 +39,12 @@ const Projects: React.FC<ExtendedProjectsProps> = ({
   }, [limit]);
 
   const categories = useMemo(() => {
-    if (projects.length === 0) return ["All"];
+    if (projects.length === 0) return ["All", "Extensions"];
 
     return [
       "All",
+      "Extensions",
+      "App",
       ...new Set(projects.flatMap((project) => project.techStack)),
     ].slice(0, 8);
   }, [projects]);
@@ -50,6 +52,14 @@ const Projects: React.FC<ExtendedProjectsProps> = ({
   const filteredProjects = useMemo(() => {
     if (!showFilter || activeFilter === "All") {
       return projects;
+    }
+
+    if (activeFilter === "Extensions") {
+      return projects.filter((project) => project.category === "Extensions");
+    }
+
+    if (activeFilter === "App") {
+      return projects.filter((project) => project.category === "App");
     }
 
     return projects.filter((project) =>
