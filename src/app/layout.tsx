@@ -78,10 +78,22 @@ export const metadata: Metadata = {
   description:
     "Frontend & Full Stack Web Developer building fast, SEO-friendly web applications using React, Next.js, and modern JavaScript.",
   openGraph: {
-    siteName: "Md Faizan Ahmad Portfolio",
-    locale: "en_IN",
-    type: "website",
-  },
+  type: "website",
+  images: [
+    {
+      url: "https://res.cloudinary.com/dyefyrszz/image/upload/v1798582333/file_000000007f4c92119fe01175007e53d0_vrvkc7.png",
+      width: 1200,
+      height: 630,
+      alt: "Md Faizan Ahmad - Frontend Developer",
+    },
+  ],
+},
+twitter: {
+  card: "summary_large_image",
+  images: [
+    "https://res.cloudinary.com/dyefyrszz/image/upload/v1798582333/file_000000007f4c92119fe01175007e53d0_vrvkc7.png",
+  ],
+},
 };
 
 // 2. Person Schema Object
